@@ -1,0 +1,201 @@
+body {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+  font-size: 1.5rem;
+}
+
+.container {
+  background-color: white;
+  width: 72vw;
+  height: 60vw;
+  display: flex;
+}
+
+.bg-area {
+  background-image: url("./images/halie-west-25xggax4bSA-unsplash.jpg");
+  background-size:cover;
+  background-position: 70%;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-area{
+    background-color:rgb(0, 0, 0, 0.4) ;
+    height: 12%;
+    width: 100%;
+    /* opacity: 40%; */
+    margin-top: 70%;
+    display: flex;
+    justify-content: center;
+
+}
+
+@font-face {
+  font-family: 'NorseCustom';
+  src: url('./fonts/norse/Norse.otf') format('opentype'),
+       url('./fonts/norse/Norsebold.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo-img{
+    display: flex;
+    height: 90%;
+    align-self: center;
+}
+
+.logo-text{
+    color: white;
+    font-family: 'NorseCustom', sans-serif;
+    font-size: 5rem;
+    font-weight: bold;
+    opacity: 100%;
+    align-self: center;
+}
+
+.form-area {
+    background-color: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+}
+
+.form-header-text {
+    width: 75%;
+    margin-left: 5%;
+    /* font-size: 2rem; */
+    margin-top: 25%;
+    font-weight: 600;
+    margin-bottom: 5%;;
+}
+
+.italize {
+    font-style: italic;
+}
+
+.form {
+    background-color: white;
+    width: 100%;
+    height: 27%;
+    display: flex;
+    /* flex-direction: column; */
+    box-shadow: 0 8px 10px -6px rgb(132, 130, 130);
+    
+}
+
+.form-header {
+    font-weight: 600;
+    /* color: rgb(100, 97, 97); */
+    margin-top: 3%;
+    margin-bottom: 3%;
+}
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5%;
+    /* justify-content: space-between; */
+    height: 100%;
+    width: 100%;
+    /* margin-bottom: 20px; */
+}
+
+/* .input-area{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+} */
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    padding-bottom: 5%;
+    /* margin-bottom: 10%; */
+}
+
+.field-set{
+    display: flex;
+    gap: 10%;
+    /* margin-top: 5%; */
+    height: 30%;
+    /* margin-bottom: 2%; */
+    padding-bottom: 2%;
+}
+
+.label-input {
+
+    display: flex;
+    flex-direction: column;
+    width: 32%;
+    /* height: 100%; */
+}
+
+label {
+    text-transform: uppercase;
+    letter-spacing: 0.1rem ;
+    font-weight: 600;
+    color: rgb(92, 90, 90);
+    font-size: 0.7rem;
+    margin-bottom: 3px;
+}
+
+input{
+    border: solid 1px #E5E7EB;
+    border-radius: 4px;;
+    height: 100%;
+}
+
+input[type="password"]:user-invalid {
+    border: solid 1px red;
+}
+
+input:focus {
+    outline:none;
+    border: 0.1rem solid rgba(18, 73, 175, 0.889);
+    box-shadow: 3px 3px 10px rgb(197, 197, 197) ;
+}
+
+.create-account-btn{
+    margin-left: 5%;
+    margin-top: 3%;
+    height: 2rem;
+}
+
+.create-account-btn button {
+    background-color: #596D48;
+    color: white;
+    border: solid 0px;
+    border-radius: 8px;
+    width: 28%;
+    height: 100%;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.create-account-btn button:active {
+    transform: scale(0.95);
+}
+
+.login {
+    margin-left: 5%;
+    margin-top: 2%;
+    font-size: 1.1rem;
+}
+
+.login a {
+    color: #596D48;
+    text-decoration: none;
+}

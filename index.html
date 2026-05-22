@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign-up</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="sign_up.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="bg-area">
+        <div class="logo-area">
+          <div class="logo">
+            <img class="logo-img" src="./images/odin-lined.png" />
+            <div class="logo-text">ODIN</div>
+          </div>
+        </div>
+      </div>
+      <div class="form-area">
+        <div class="form-header-text">
+          <p>
+            This is not a real online service! You know you need something like
+            this in your life to help you realize your deepest dreams. Sign up
+            now to get started.
+          </p>
+          <p>You <span class="italize">know</span> you want to.</p>
+        </div>
+        <div class="form">
+          <div class="form-box">
+            <div class="form-header">Let's do this!</div>
+            <form id ="register-form" action="#" method="post">
+              <div class="field-set">
+                <div class="label-input">
+                  <label for="first_name">First Name</label>
+                  <input required type="text" id="first_name" name="first_name" />
+                </div>
+
+                <div class="label-input">
+                  <label for="last_name">Last Name</label>
+                  <input required type="text" id="last_name" name="last_name" />
+                </div>
+              </div>
+              <div class="field-set">
+                <div class="label-input">
+                  <label for="email">email</label>
+                  <input required type="email" id="email" name="email" />
+                </div>
+
+                <div class="label-input">
+                  <label for="phone_number">phone number</label>
+                  <input type="tel" id="phone_number" name="phone_number" />
+                </div>
+              </div>
+              <div class="field-set">
+                <div class="label-input">
+                  <label for="password">Password</label>
+                  <input required type="password" id="password" name="password" />
+                </div>
+
+                <div class="label-input">
+                  <label for="confirm_password">Confirm Password</label>
+                  <input required type="password" id="confirm_password" name="confirm_password" />
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="create-account-btn">
+          <button type="submit" form="register-form">Create Account</button>
+        </div>
+        <div class="login">
+          Already have an account? <a href="#">Login</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
